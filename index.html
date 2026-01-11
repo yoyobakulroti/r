@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Personal Website</title>
+    <link rel="stylesheet" href="./style.css">
+
+  
+<style>
+a,abbr,acronym,address,applet,article,aside,audio,b,big,blockquote,body,canvas,caption,center,cite,code,dd,del,details,dfn,div,dl,dt,em,embed,fieldset,figcaption,figure,footer,form,h1,h2,h3,h4,h5,h6,header,hgroup,html,i,iframe,img,ins,kbd,label,legend,li,mark,menu,nav,object,ol,output,p,pre,q,ruby,s,samp,section,small,span,strike,strong,sub,summary,sup,table,tbody,td,tfoot,th,thead,time,tr,tt,u,ul,var,video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline
+}
+
+article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section {
+	display: block
+}
+
+body {
+	line-height: 1
+}
+
+ol,ul {
+	list-style: none
+}
+
+blockquote,q {
+	quotes: none
+}
+
+blockquote:after,blockquote:before,q:after,q:before {
+	content: '';
+	content: none
+}
+
+table {
+	border-collapse: collapse;
+	border-spacing: 0
+}
+
+*,:after,:before {
+	box-sizing: border-box
+}
+
+*,:after,:before {
+	box-sizing: border-box
+}
+
+html {
+	font-synthesis: none;
+	-moz-osx-font-smoothing: grayscale;
+	-webkit-font-smoothing: antialiased;
+	font-smooth: antialiased;
+	-webkit-overflow-scrolling: touch;
+	scrollbar-width: none!important
+}
+
+body {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	position: relative;
+	font-weight: 400;
+	font-display: swap;
+	font-family: -apple-system,system-ui,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+	color: #444;
+	line-height: 1.6;
+	font-size: 1.4rem
+}
+
+button {
+	cursor: pointer;
+	padding: 0;
+	background-color: inherit
+}
+
+img {
+	width: 100%;
+	height: auto
+}
+
+a {
+	text-decoration: none
+}
+
+strong {
+	font-weight: 700
+}
+
+@media screen and (max-width: 640px) {
+	html {
+		font-size:59%
+	}
+}
+
+@media screen and (min-width: 768px) {
+	html {
+		font-size:62.5%
+	}
+}
+
+@media screen and (min-width: 1024px) {
+	html {
+		font-size:62.5%
+	}
+}
+
+@font-face {
+	font-family: Lato;
+	src: url(https://prod.flowcvassets.com/fonts/lato/lato-400-normal.woff2) format('woff2');
+	font-weight: 400;
+	font-style: normal;
+	font-stretch: normal;
+	font-display: swap
+}
+
+@font-face {
+	font-family: Lato;
+	src: url(https://prod.flowcvassets.com/fonts/lato/lato-700-normal.woff2) format('woff2');
+	font-weight: 700;
+	font-style: normal;
+	font-stretch: normal;
+	font-display: swap
+}
+
+@font-face {
+	font-family: Lato;
+	src: url(https://prod.flowcvassets.com/fonts/lato/lato-400-italic.woff2) format('woff2');
+	font-weight: 400;
+	font-style: italic;
+	font-stretch: normal;
+	font-display: swap
+}
+
+@font-face {
+	font-family: Lato;
+	src: url(https://prod.flowcvassets.com/fonts/lato/lato-700-italic.woff2) format('woff2');
+	font-weight: 700;
+	font-style: italic;
+	font-stretch: normal;
+	font-display: swap
+}
+a,abbr,acronym,address,applet,article,aside,audio,b,big,blockquote,body,canvas,caption,center,cite,code,dd,del,details,dfn,div,dl,dt,em,embed,fieldset,figcaption,figure,footer,form,h1,h2,h3,h4,h5,h6,header,hgroup,html,i,iframe,img,ins,kbd,label,legend,li,main,mark,menu,nav,object,ol,output,p,pre,q,ruby,s,samp,section,small,span,strike,strong,sub,summary,sup,table,tbody,td,tfoot,th,thead,time,tr,tt,u,ul,var,video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline
+}
+
+article,aside,details,figcaption,figure,footer,header,hgroup,main,menu,nav,section {
+	display: block
+}
+
+[hidden] {
+	display: none
+}
+
+body {
+	line-height: 1
+}
+
+menu,ol,ul {
+	list-style: none
+}
+
+blockquote,q {
+	quotes: none
+}
+blockquote:after,blockquote:before,q:after,q:before {
+	content: '';
+	content: none
+}
+
+table {
+	border-collapse: collapse;
+	border-spacing: 0
+}
+
+html {
+	-webkit-scrollbar-width: none!important;
+	-moz-scrollbar-width: none!important;
+	-ms-scrollbar-width: none!important;
+	scrollbar-width: none!important;
+	box-sizing: border-box;
+	font-size: 59%
+}
+
+html::-webkit-scrollbar {
+	display: none
+}
+
+/*!sc*/
+*,:after,:before {
+	box-sizing: border-box
+}
+
+body {
+	width: 100%;
+	min-height: 100vh;
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-flex-direction: column;
+	-ms-flex-direction: column;
+	flex-direction: column;
+	position: relative;
+	font-synthesis: none;
+	-moz-osx-font-smoothing: grayscale;
+	-webkit-font-smoothing: antialiased;
+	font-weight: 400;
+	font-display: swap
+}
+
+/*!sc*/
+button {
+	cursor: pointer;
+	padding: 0;
+	background-color: inherit
+}
+
+img {
+	width: 100%;
+	height: auto
+}
+
+a {
+	-webkit-text-decoration: none;
+	text-decoration: none
+}
+
+strong {
+	font-weight: 700
+}
+
+data-styled.g2[id=sc-global-dQrtBc1] {
+	content: "sc-global-dQrtBc1,"
+}
+
+.WjBEv {
+	border-radius: 50%;
+	position: static;
+	visibility: visible;
+	width: 100%
+}
+
+data-styled.g4[id=sc-gsDKAQ] {
+	content: "WjBEv,"
+}
+
+.bOgtYO {
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: center;
+	-webkit-justify-content: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+	-webkit-align-self: center;
+	-ms-flex-item-align: center;
+	align-self: center;
+	-webkit-align-items: center;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center;
+	overflow: hidden;
+	padding-bottom: 2.6rem
+}
+
+@media screen and (min-width: 1024px) {
+	.bOgtYO {
+		-webkit-align-self:center;
+		-ms-flex-item-align: center;
+		align-self: center;
+		padding-left: 0;
+		padding-right: 4.4rem;
+		padding-bottom: 0
+	}
+}
+
+data-styled.g12[id=sc-pVTFL] {
+	content: "bOgtYO,"
+}
+
+.eDbsqe {
+	width: 100%;
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-flex-wrap: wrap;
+	-ms-flex-wrap: wrap;
+	flex-wrap: wrap;
+	-webkit-box-pack: center;
+	-webkit-justify-content: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+	-webkit-align-items: center;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center;
+	-webkit-align-self: center;
+	-ms-flex-item-align: center;
+	align-self: center
+}
+
+data-styled.g14[id=sc-kDTinF] {
+	content: "eDbsqe,"
+}
+
+.fwPvsW {
+	width: 4.6rem;
+	height: 4.6rem;
+	border: 1px solid;
+	margin: .66rem;
+	background-color: none;
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: center;
+	-webkit-justify-content: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+	-webkit-align-items: center;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center;
+	cursor: pointer;
+	border-radius: 4px;
+	-webkit-text-decoration: none;
+	text-decoration: none;
+	color: inherit;
+	-webkit-transition: .3s;
+	transition: .3s
+}
+
+.fwPvsW svg {
+	height: 2rem;
+	fill: #fff
+}
+
+.fwPvsW:hover {
+	opacity: .6
+}
+
+data-styled.g17[id=sc-egiyK] {
+	content: "fwPvsW,"
+}
+
+.bSYrCn {
+	width: 100%;
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-flex-direction: column;
+	-ms-flex-direction: column;
+	flex-direction: column;
+	margin-bottom: 3rem;
+	-webkit-box-pack: center;
+	-webkit-justify-content: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+	text-align: center
+}
+
+@media screen and (min-width: 1024px) {
+	.bSYrCn {
+		-webkit-flex-direction:row;
+		-ms-flex-direction: row;
+		flex-direction: row;
+		-webkit-align-items: center;
+		-webkit-box-align: center;
+		-ms-flex-align: center;
+		align-items: center
+	}
+}
+
+.bSYrCn img {
+	-webkit-transition: width .3s;
+	transition: width .3s;
+	max-width: 18rem;
+	min-width: 0;
+	-webkit-align-self: center;
+	-ms-flex-item-align: center;
+	align-self: center
+}
+
+@media screen and (min-width: 1024px) {
+	.bSYrCn img {
+		max-width:20rem
+	}
+}
+
+.bSYrCn>:first-child {
+	margin-top: 0!important;
+	margin-left: 0!important
+}
+
+.bSYrCn>:last-child {
+	margin-bottom: 0!important;
+	margin-right: 0!important
+}
+
+data-styled.g18[id=sc-bqiRlB] {
+	content: "bSYrCn,"
+}
+
+.eOOjhv {
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-flex-direction: column;
+	-ms-flex-direction: column;
+	flex-direction: column;
+	-webkit-align-items: center;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center
+}
+
+data-styled.g19[id=sc-ksdxgE] {
+	content: "eOOjhv,"
+}
+
+.kMmoQC {
+	-webkit-flex-direction: column;
+	-ms-flex-direction: column;
+	flex-direction: column
+}
+
+.kMmoQC>:first-child {
+	margin-top: 0!important;
+	margin-left: 0!important
+}
+
+.kMmoQC>:last-child {
+	margin-bottom: 0!important;
+	margin-right: 0!important
+}
+
+data-styled.g20[id=sc-hBUSln] {
+	content: "kMmoQC,"
+}
+
+.glbodC {
+	width: 100%;
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: center;
+	-webkit-justify-content: center;
+	-ms-flex-pack: center;
+	justify-content: center
+}
+
+data-styled.g21[id=sc-fotOHu] {
+	content: "glbodC,"
+}
+
+.gEKEiq {
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+	display: flex;
+	gap: .6rem;
+	border-radius: 4px;
+	font-weight: 700;
+	font-size: 1.8rem;
+	cursor: pointer;
+	padding: 1.1rem 1.6rem 1rem 1.6rem;
+	background-color: #fff;
+	color: #212121;
+	-webkit-transition: .3s;
+	transition: .3s
+}
+
+@media screen and (min-width: 1024px) {
+	.gEKEiq {
+		font-size:2rem
+	}
+}
+
+.gEKEiq:hover {
+	box-shadow: 1rem 1rem 3.15rem 0 rgba(0,0,0,.25)
+}
+
+data-styled.g22[id=sc-fFeiMQ] {
+	content: "gEKEiq,"
+}
+
+.jqMGwH {
+	padding: 0 .6rem 0 0;
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-align-items: center;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center
+}
+
+.jqMGwH svg {
+	height: 1.8rem;
+	margin: 0;
+	padding: 0;
+	fill: #212121
+}
+
+@media screen and (min-width: 1024px) {
+	.jqMGwH svg {
+		height:2rem
+	}
+}
+
+data-styled.g23[id=sc-bkkeKt] {
+	content: "jqMGwH,"
+}
+
+.hwPBWh {
+	width: 100%;
+	overflow: hidden;
+	color: rgba(255,255,255,.75);
+	white-space: pre-wrap;
+	word-break: break-word
+}
+
+.hwPBWh strong {
+	font-weight: 700
+}
+
+.hwPBWh em {
+	font-style: italic
+}
+
+.hwPBWh br {
+	line-height: .6
+}
+
+data-styled.g26[id=sc-hGPBjI] {
+	content: "hwPBWh,"
+}
+
+.fcyJva {
+	width: 100%;
+/*                 white-space: pre-wrap; */
+	margin-bottom: 3rem;
+	text-align: center;
+	overflow-y: auto;
+	overflow-x: hidden
+}
+
+@media screen and (min-width: 1024px) {
+	.fcyJva {
+		max-width:40vw
+	}
+}
+
+.fcyJva strong {
+	font-weight: 700
+}
+
+.fcyJva em {
+	font-style: italic
+}
+
+.fcyJva br {
+	line-height: .6
+}
+
+.fcyJva a {
+	-webkit-text-decoration: underline;
+	text-decoration: underline;
+	color: inherit
+}
+
+data-styled.g30[id=sc-bBHxTw] {
+	content: "fcyJva,"
+}
+
+.eLvck {
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+	display: flex;
+	margin-top: auto;
+	margin-bottom: auto;
+	width: 95%;
+	-webkit-flex-direction: column;
+	-ms-flex-direction: column;
+	flex-direction: column;
+	box-shadow: none;
+	border-radius: .8rem;
+	-webkit-animation: fadeIn 2s ease;
+	animation: fadeIn 2s ease;
+	-webkit-transition: width .3s;
+	transition: width .3s
+}
+
+@media screen and (min-width: 1024px) {
+	.eLvck {
+		width:auto;
+		-webkit-flex-direction: row;
+		-ms-flex-direction: row;
+		flex-direction: row
+	}
+}
+
+data-styled.g31[id=sc-iwjdpV] {
+	content: "eLvck,"
+}
+
+.elzvTo {
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-flex-direction: column;
+	-ms-flex-direction: column;
+	flex-direction: column;
+	width: 100%;
+	border-radius: .8rem;
+	-webkit-align-items: center;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center;
+	background: 0 0;
+	padding: 3.5999999999999996rem;
+	padding: 1.0499999999999998rem
+}
+
+@-webkit-keyframes fadeIn {
+	0% {
+		opacity: 0
+	}
+
+	100% {
+		opacity: 1
+	}
+}
+
+@keyframes fadeIn {
+	0% {
+		opacity: 0
+	}
+
+	100% {
+		opacity: 1
+	}
+}
+
+@media screen and (min-width: 1024px) {
+	.elzvTo {
+		width:100%;
+		border-radius: .8rem
+	}
+}
+
+@media screen and (min-width: 1024px) {
+	.elzvTo {
+		padding:6rem
+	}
+}
+
+.elzvTo>:first-child {
+	margin-top: 0!important;
+	margin-left: 0!important
+}
+
+.elzvTo>:last-child {
+	margin-bottom: 0!important;
+	margin-right: 0!important
+}
+
+data-styled.g32[id=sc-cxpSdN] {
+	content: "elzvTo,"
+}
+
+.iTTWTc>:first-child {
+	margin-top: 0!important;
+	margin-left: 0!important
+}
+
+.iTTWTc>:last-child {
+	margin-bottom: 0!important;
+	margin-right: 0!important
+}
+
+data-styled.g33[id=sc-llYSUQ] {
+	content: "iTTWTc,"
+}
+
+.ekzeGY {
+	padding: 5% 2.5%;
+	width: 100%;
+	min-height: 100vh;
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: center;
+	-webkit-justify-content: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+	-webkit-align-items: center;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center;
+	background-image: linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),url(https://images.unsplash.com/photo-1542797488-3a16b9b11784?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE4ODN8MHwxfHNlYXJjaHwzOHx8cmFpbmJvd3xlbnwwfHx8fDE2ODUxMTg0MTR8MA&ixlib=rb-4.0.3&q=80&w=1080);
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	overflow: auto;
+	color: rgba(255,255,255,.9);
+	font-family: Lato,-apple-system,system-ui,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+	font-weight: 400;
+	word-break: normal;
+	word-wrap: normal;
+	-webkit-hyphens: none;
+	-moz-hyphens: none;
+	-ms-hyphens: none;
+	hyphens: none;
+	font-kerning: normal;
+	-moz-font-feature-settings: 'kern','liga','clig','calt';
+	-ms-font-feature-settings: 'kern','liga','clig','calt';
+	-webkit-font-feature-settings: 'kern','liga','clig','calt';
+	font-feature-settings: 'kern','liga','clig','calt';
+	font-kerning: normal
+}
+
+@media screen and (min-width: 1024px) {
+	.ekzeGY {
+		padding:2.5%
+	}
+}
+
+.ekzeGY * {
+	line-height: 2.7rem
+}
+
+@media screen and (min-width: 1024px) {
+	.ekzeGY * {
+		line-height:3rem
+	}
+}
+
+.ekzeGY p {
+	font-size: 1.8rem;
+	line-height: 2.7rem
+}
+
+@media screen and (min-width: 1024px) {
+	.ekzeGY p {
+		font-size:2rem;
+		line-height: 3rem;
+		max-width: 60rem
+	}
+}
+
+.ekzeGY li {
+	font-size: 1.8rem
+}
+
+@media screen and (min-width: 1024px) {
+	.ekzeGY li {
+		font-size:2rem;
+		max-width: 40vw
+	}
+}
+
+.ekzeGY h1,.ekzeGY h2 {
+	text-rendering: optimizeLegibility;
+	font-family: inherit
+}
+
+@media screen and (min-width: 1024px) {
+	.ekzeGY h1,.ekzeGY h2 {
+		max-width:40vw
+	}
+}
+
+/*!sc*/
+.ekzeGY h1 {
+	font-size: 4.05rem;
+	margin-bottom: 1.5rem;
+	line-height: 4.455rem;
+	font-weight: 700;
+	-webkit-letter-spacing: -.04rem;
+	-moz-letter-spacing: -.04rem;
+	-ms-letter-spacing: -.04rem;
+	letter-spacing: -.04rem
+}
+
+@media screen and (min-width: 1024px) {
+	.ekzeGY h1 {
+		font-size:4.5rem;
+		margin-bottom: 1.875rem;
+		line-height: 4.5rem
+	}
+}
+
+.ekzeGY h2 {
+	font-size: 2.7rem;
+	margin-bottom: 1.5rem;
+	line-height: 3.105rem
+}
+
+@media screen and (min-width: 1024px) {
+	.ekzeGY h2 {
+		font-size:3rem;
+		margin-bottom: 1.875rem;
+		line-height: 3.4499999999999997rem
+	}
+}
+
+data-styled.g35[id=sc-iJKOTD] {
+	content: "ekzeGY,"
+}
+</style>
+</head>
+    
+  <body>
+  <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="https://i.pinimg.com/originals/21/f2/07/21f2078d23f9195570a3711c018328b2.png">
+    <title>My Personal Website</title>
+</head>
+<body>
+
+    <div class="sc-iJKOTD ekzeGY">
+        <div class="sc-iwjdpV eLvck">
+            <div class="sc-cxpSdN elzvTo">
+                <div class="sc-bqiRlB bSYrCn">
+                    <div class="sc-jrQzAO jIEVBe">
+                        <div class="sc-pVTFL bOgtYO">
+                            <img src="https://www.gastouderbureauadmiraal.nl/wp-content/uploads/2016/02/dummy-profile-pic-male.jpg" alt="Eray (Kurt) Redzheb" class="sc-gsDKAQ WjBEv">
+                        </div>
+                    </div>
+                    <div class="sc-hBUSln kMmoQC">
+                        <div class="sc-ksdxgE eOOjhv">
+                            <h1 class="sc-iCfMLu eehqFj">John (Doe) Smith</h1>
+                            <h2 class="sc-gKclnd bEOvQm">Software Developer</h2>
+                        </div>
+                        <div class="sc-kDTinF eDbsqe">
+                            <div class="sc-crHmcD jDvJAM">
+                                <a href="#" target="_blank" class="sc-egiyK fwPvsW">
+                                    <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <title>Instagram</title>
+                                        <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                            <div class="sc-crHmcD jDvJAM">
+                                <a href="#" target="_blank" class="sc-egiyK fwPvsW">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <title>Linkedin icon</title>
+                                        <path d="M7.2 20.8h-4v-12h4v12zM5.202 7.2a2 2 0 11-.004-4 2 2 0 01.004 4zM21.6 20.8h-3.845v-5.84c0-1.393-.027-3.183-2-3.183-2.002 0-2.31 1.516-2.31 3.082V20.8H9.6V8.791h3.69v1.64h.054c.512-.944 1.768-1.939 3.64-1.939 3.896 0 4.616 2.488 4.616 5.722V20.8z"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                            <div class="sc-crHmcD jDvJAM">
+                                <a href="#" target="_blank" class="sc-egiyK fwPvsW">
+                                    <svg viewBox="0 0 48 48" fill="none">
+                                        <title>Email</title>
+                                        <path d="M46.652 1.348L45.432.084 1.302 14.12l-.466 3.484L14.33 28.31 40.746 7.254 19.69 33.67l10.706 13.494 3.484-.466 14.036-44.13-1.264-1.22z"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sc-llYSUQ iTTWTc">
+                    <div class="sc-bBHxTw fcyJva">
+                        <div class="sc-hGPBjI hwPBWh">
+                            <p class="sc-kfPuZi ihOOoE">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur earum perferendis beatae eum sequi quod doloribus consequatur aperiam, quaerat commodi, quidem fugiat ut natus magni sed tempore? Minus, labore repellendus!</p>
+                        </div>
+                    </div>
+                    <div class="sc-fotOHu glbodC .cta-button">
+                        <a href="#" target="_blank" class="sc-fFeiMQ gEKEiq">
+                            <div class="sc-bkkeKt jqMGwH">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30">
+                                    <path d="M9.631 3.225l12.033 12.032L21 17l-5.56.04 3.573 7.915a1.438 1.438 0 11-2.63 1.163L12.92 18.12l-3.177 3.545L8 21V4l1.631-.775z"></path>
+                                    <path d="M9 3a1 1 0 100 2 1 1 0 100-2zm0 17a1 1 0 100 2 1 1 0 100-2zm12-5a1 1 0 100 2 1 1 0 100-2z"></path>
+                                </svg>
+                            </div>
+                            <span>My Website</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+
+<script>
+function pr() {
+                var t, e, n, o, i, d, c, w, r, a, l, h = document.getElementById("ppc"), s = document.getElementById("pp");
+                function g(t, e, n, o) {
+                    var i = t / 2;
+                    return {
+                        wPct: e = 1 + ((e = 1 + (e - 1) * (1 - t)) - 1) * (1 - i),
+                        topPct: n -= i,
+                        leftPct: o *= 1 - (t + i)
+                    }
+                }
+                h && s && (t = (o = h.getBoundingClientRect()).width,
+                e = o.height,
+                r = (l = JSON.parse(h.dataset.dim)).a,
+                c = l.b,
+                n = l.c,
+                a = l.d,
+                w = r / (d = r * l.e),
+                o = (i = r * a) / d,
+                o = (i - ((h = t / e) - 1) * d / 2) / (a = d * h),
+                i = i = c * n / (c * l.f),
+                l = (d = t * (w = r / a)) / (n = r / c),
+                a = e * Math.abs(i),
+                r = t * o,
+                w <= 1 && (c = 1 - w,
+                i *= (w = 1) + c * h,
+                o = 0),
+                (r = d - r) < t && (w += (r = t - r) / d,
+                o -= r / t / 2),
+                a = (l = l - e - a) / e,
+                h < 1 && 1 < n && 0 < l && (t * (l = g(a, w, i, o)).wPct / n - e * Math.abs(l.topPct) < e && !(e < t * (l = g(a / 4, w, i, o)).wPct / n - e * Math.abs(l.topPct)) || (w = l.wPct,
+                i = l.topPct,
+                o = l.leftPct)),
+                s.style.width = "".concat(100 * w, "%"),
+                s.style.left = "-".concat(100 * o, "%"),
+                s.style.top = "-".concat(100 * i, "%"))
+            }
+            console.log("window.innerWidth", window.innerWidth),
+            console.log("window.outerWidth", window.outerWidth),
+            console.log("window.innerHeight", window.innerHeight),
+            console.log("window.outerHeight", window.outerHeight),
+            window.addEventListener("DOMContentLoaded", function() {
+                pr()
+            }),
+            window.addEventListener("resize", function() {
+                pr()
+            })
+</script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
